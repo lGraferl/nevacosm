@@ -1,0 +1,129 @@
+.layout-1 { background-color:#f8f4f0;position:relative;width:100%;height:100%; }
+.layout-2 { position:absolute;border-color:rgba(12,47,39,0.3);border-bottom-width:0.5px;border-style:solid;align-content:stretch;display:flex;height:74px;align-items:center;justify-content:space-between;left:0;padding-inline:80px;padding-block:16px;top:0;width:1440px; }
+.layout-3 { overflow-wrap:break-word;align-content:stretch;display:flex;font-family:"TT Interfaces",sans-serif;font-weight:400;gap:24px;align-items:center;line-height:normal;font-style:normal;position:relative;flex-shrink:0;color:#0c2f27;font-size:14px;white-space:nowrap; }
+.layout-4 { position:relative;flex-shrink:0; }
+.layout-5 { height:34px;position:relative;flex-shrink:0;width:158.711px; }
+.layout-6 { position:absolute;display:block;inset:0;max-width:none;width:100%;height:100%; }
+.layout-7 { align-content:stretch;display:flex;gap:24px;align-items:center;justify-content:flex-end;position:relative;flex-shrink:0;width:293px; }
+.layout-8 { position:relative;flex-shrink:0;width:24px;height:24px; }
+.layout-9 { position:absolute;display:contents;inset:0; }
+.layout-10 { background-color:#0c2f27;align-content:stretch;display:flex;height:42px;align-items:center;padding-inline:28px;position:relative;border-radius:24px;flex-shrink:0; }
+.layout-11 { overflow-wrap:break-word;font-family:"TT Interfaces",sans-serif;font-weight:500;line-height:normal;font-style:normal;position:relative;flex-shrink:0;font-size:16px;color:white;white-space:nowrap; }
+.layout-12 { translate:-50%;position:absolute;align-content:stretch;display:flex;gap:108px;align-items:center;left:50%;top:114px;width:1280px; }
+.layout-13 { overflow-wrap:break-word;flex:1 0 0;font-family:"TT Interfaces",sans-serif;font-weight:400;font-weight:400;line-height:0;min-width:1px;font-style:normal;position:relative;color:#0c2f27;font-size:0px; }
+.layout-14 { font-family:Opium,serif;font-weight:400;line-height:normal;color:#1e1c18;font-size:64px; }
+.layout-15 { font-family:Opium,serif;font-weight:400;line-height:normal;color:#ae4928;font-size:64px; }
+.layout-16 { align-content:stretch;display:flex;flex-direction:column;gap:24px;align-items:flex-start;position:relative;flex-shrink:0;width:518px; }
+.layout-17 { overflow-wrap:break-word;font-family:"TT Interfaces",sans-serif;font-weight:400;line-height:24px;min-width:100%;font-style:normal;position:relative;flex-shrink:0;color:#0c2f27;font-size:18px;letter-spacing:-0.35px;width:min-content; }
+.layout-18 { align-content:stretch;display:flex;gap:24px;align-items:center;position:relative;flex-shrink:0; }
+.layout-19 { background-color:#af4a26;align-content:stretch;display:flex;height:48px;align-items:center;padding-inline:28px;position:relative;border-radius:24px;flex-shrink:0; }
+.layout-20 { overflow-wrap:break-word;font-family:"TT Interfaces",sans-serif;font-weight:400;line-height:normal;font-style:normal;position:relative;flex-shrink:0;font-size:18px;color:white;white-space:nowrap; }
+.layout-21 { border-width:1px;border-color:#0c2f27;border-style:solid;align-content:stretch;display:flex;height:48px;align-items:center;justify-content:space-between;padding-inline:28px;position:relative;border-radius:24px;flex-shrink:0;width:206px; }
+.layout-22 { overflow-wrap:break-word;font-family:"TT Interfaces",sans-serif;font-weight:400;line-height:normal;font-style:normal;position:relative;flex-shrink:0;color:#0c2f27;font-size:18px;white-space:nowrap; }
+.layout-23 { position:relative;flex-shrink:0;width:20px;height:20px; }
+.layout-24 { translate:-50%;overflow-wrap:break-word;position:absolute;font-family:"TT Interfaces",sans-serif;font-weight:400;line-height:normal;left:50%;font-style:normal;color:#0c2f27;font-size:16px;text-align:center;top:1279px;letter-spacing:-0.35px;width:518px; }
+.layout-25 { translate:-50%;position:absolute;height:600px;left:50%;border-radius:24px;top:310px;width:1280px; }
+.layout-26 { position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;border-radius:24px;width:100%;height:100%; }
+.layout-27 { position:absolute;align-content:stretch;display:flex;flex-direction:column;gap:96px;height:864px;align-items:center;line-height:0;left:80px;top:1145px;width:1280px; }
+.layout-28 { overflow-wrap:break-word;flex:1 0 0;font-family:Opium,serif;font-weight:400;min-height:1px;font-style:normal;position:relative;color:#1e1c18;font-size:48px;text-align:center;width:654px; }
+.layout-29 { line-height:normal; }
+.layout-30 { line-height:normal;color:#ae4928; }
+.layout-31 { grid-template-columns:max-content;grid-template-rows:max-content;display:inline-grid;place-items:start;position:relative;flex-shrink:0; }
+.layout-32 { background-color:#f5ece3;grid-column:1;align-content:stretch;display:flex;flex-direction:column;height:297px;align-items:flex-start;justify-content:space-between;margin-left:0;margin-top:24px;padding:24px;position:relative;border-radius:24px;grid-row:1;width:411px; }
+.layout-33 { background-color:#fcfaf8;align-content:stretch;display:flex;align-items:center;justify-content:center;padding:12px;position:relative;border-radius:10000px;flex-shrink:0; }
+.layout-34 { position:relative;flex-shrink:0;width:36px;height:36px; }
+.layout-35 { overflow-wrap:break-word;align-content:stretch;display:flex;flex-direction:column;gap:8px;align-items:flex-start;line-height:normal;font-style:normal;position:relative;flex-shrink:0;width:363px; }
+.layout-36 { font-family:Opium,serif;font-weight:400;position:relative;flex-shrink:0;font-size:32px;color:black;width:100%; }
+.layout-37 { font-family:"TT Interfaces",sans-serif;font-weight:400;position:relative;flex-shrink:0;color:#0c2f27;font-size:16px;letter-spacing:-0.35px;width:100%;white-space:pre-wrap; }
+.layout-38 { background-color:#f5ece3;grid-column:1;align-content:stretch;display:flex;flex-direction:column;height:289px;align-items:flex-start;justify-content:space-between;margin-left:869px;margin-top:48px;padding:24px;position:relative;border-radius:24px;grid-row:1;width:411px; }
+.layout-39 { background-color:#f5ece3;grid-column:1;align-content:stretch;display:flex;flex-direction:column;height:249px;align-items:flex-start;justify-content:space-between;margin-left:0;margin-top:345px;padding:24px;position:relative;border-radius:24px;grid-row:1;width:411px; }
+.layout-40 { background-color:#f5ece3;grid-column:1;align-content:stretch;display:flex;flex-direction:column;height:289px;align-items:flex-start;justify-content:space-between;margin-left:869px;margin-top:361px;padding:24px;position:relative;border-radius:24px;grid-row:1;width:411px; }
+.layout-41 { grid-column:1;height:650px;margin-left:435px;margin-top:0;position:relative;border-bottom-left-radius:24px;border-bottom-right-radius:24px;border-top-left-radius:1000px;border-top-right-radius:1000px;grid-row:1;width:410px; }
+.layout-42 { position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;border-bottom-left-radius:24px;border-bottom-right-radius:24px;border-top-left-radius:1000px;border-top-right-radius:1000px;width:100%;height:100%; }
+.layout-43 { translate:-50%;position:absolute;border-color:rgba(12,47,39,0.3);border-bottom-width:1px;border-style:solid;border-top-width:1px;align-content:stretch;display:flex;gap:48px;height:95px;align-items:center;justify-content:center;left:50%;padding-block:20px;top:970px;width:1440px; }
+.layout-44 { align-content:stretch;display:flex;align-items:center;position:relative;flex-shrink:0; }
+.layout-45 { height:18.938px;position:relative;flex-shrink:0;width:78.276px; }
+.layout-46 { position:absolute;inset:0;overflow:hidden;pointer-events:none; }
+.layout-47 { position:absolute;height:93.6%;left:0.7%;max-width:none;top:3.2%;width:100.2%; }
+.layout-48 { position:relative;flex-shrink:0;width:5.218px;height:5.218px; }
+.layout-49 { height:44.356px;position:relative;flex-shrink:0;width:207.053px; }
+.layout-50 { height:53.227px;position:relative;flex-shrink:0;width:44.356px; }
+.layout-51 { position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;width:100%;height:100%; }
+.layout-52 { height:30.821px;position:relative;flex-shrink:0;width:93.931px; }
+.layout-53 { position:absolute;height:229.8%;left:-20.31%;max-width:none;top:-55.38%;width:142.19%; }
+.layout-54 { position:relative;flex-shrink:0;width:37.833px;height:37.833px; }
+.layout-55 { height:16.734px;position:relative;flex-shrink:0;width:96.54px; }
+.layout-56 { position:absolute;background-color:#e4edf5;align-content:stretch;display:flex;flex-direction:column;gap:40px;align-items:center;left:0;padding:80px;top:2089px;width:1440px; }
+.layout-57 { align-content:stretch;display:flex;align-items:flex-end;justify-content:space-between;position:relative;flex-shrink:0;width:100%; }
+.layout-58 { overflow-wrap:break-word;font-family:Opium,serif;font-weight:400;line-height:0;font-style:normal;position:relative;flex-shrink:0;color:#1e1c18;font-size:48px;white-space:pre; }
+.layout-59 { background-color:#1e1c18;align-content:stretch;display:flex;height:42px;align-items:center;justify-content:center;padding-inline:16px;padding-block:8px;position:relative;border-radius:1000px;flex-shrink:0; }
+.layout-60 { align-content:flex-start;display:flex;flex-wrap:wrap;gap:24px;align-items:flex-start;position:relative;flex-shrink:0;width:100%; }
+.layout-61 { align-content:stretch;display:flex;flex-direction:column;gap:16px;align-items:flex-start;position:relative;flex-shrink:0;width:628px; }
+.layout-62 { height:375px;position:relative;border-radius:1000px;flex-shrink:0;width:100%; }
+.layout-63 { position:absolute;inset:0;pointer-events:none;border-radius:1000px; }
+.layout-64 { position:absolute;max-width:none;object-fit:cover;border-radius:1000px;width:100%;height:100%; }
+.layout-65 { align-content:stretch;display:flex;flex-direction:column;gap:4px;height:43px;align-items:flex-start;position:relative;flex-shrink:0;width:100%; }
+.layout-66 { align-content:stretch;display:flex;align-items:center;justify-content:space-between;position:relative;flex-shrink:0;width:100%; }
+.layout-67 { overflow-wrap:break-word;font-family:Opium,serif;font-weight:400;line-height:normal;font-style:normal;position:relative;flex-shrink:0;color:#163128;font-size:18px;white-space:nowrap; }
+.layout-68 { overflow-wrap:break-word;font-family:"TT Interfaces",sans-serif;font-weight:400;line-height:normal;font-style:normal;opacity:.6;position:relative;flex-shrink:0;font-size:14px;color:black;width:100%; }
+.layout-69 { align-content:stretch;display:flex;flex-direction:column;gap:16px;align-items:flex-start;position:relative;flex-shrink:0;width:302px; }
+.layout-70 { height:375px;position:relative;border-radius:18px;flex-shrink:0;width:100%; }
+.layout-71 { position:absolute;inset:0;pointer-events:none;border-radius:18px; }
+.layout-72 { position:absolute;background-color:#f8fafc;inset:0;border-radius:18px; }
+.layout-73 { position:absolute;max-width:none;object-fit:cover;border-radius:18px;width:100%;height:100%; }
+.layout-74 { align-content:stretch;display:flex;flex-direction:column;gap:4px;align-items:flex-start;position:relative;flex-shrink:0;width:100%; }
+.layout-75 { position:absolute;inset:0;max-width:none;object-fit:cover;pointer-events:none;border-radius:18px;width:100%;height:100%; }
+.layout-76 { position:absolute;align-content:stretch;display:flex;gap:109px;align-items:center;left:0;padding:80px;top:3299px; }
+.layout-77 { align-content:stretch;display:flex;flex-direction:column;gap:24px;align-items:flex-start;position:relative;flex-shrink:0;width:627px; }
+.layout-78 { align-content:stretch;display:flex;align-items:center;padding-bottom:16px;position:relative;flex-shrink:0;width:100%; }
+.layout-79 { overflow-wrap:break-word;font-family:Opium,serif;font-weight:400;line-height:0;font-style:normal;position:relative;flex-shrink:0;color:#163128;font-size:48px;white-space:pre; }
+.layout-80 { height:0;position:relative;flex-shrink:0;width:100%; }
+.layout-81 { position:absolute;inset:-0.25px 0; }
+.layout-82 { display:block;max-width:none;width:100%;height:100%; }
+.layout-83 { overflow-wrap:break-word;align-content:stretch;display:flex;gap:24px;align-items:flex-start;line-height:normal;font-style:normal;position:relative;flex-shrink:0;width:100%; }
+.layout-84 { font-family:Opium,serif;font-weight:400;position:relative;flex-shrink:0;color:#ae4928;font-size:24px;white-space:nowrap; }
+.layout-85 { align-content:stretch;display:flex;flex-direction:column;gap:8px;align-items:flex-start;justify-content:center;position:relative;flex-shrink:0;color:#163128; }
+.layout-86 { align-content:stretch;display:flex;align-items:center;justify-content:space-between;position:relative;flex-shrink:0;width:581px;white-space:nowrap; }
+.layout-87 { font-family:Opium,serif;font-weight:400;position:relative;flex-shrink:0;font-size:24px; }
+.layout-88 { font-family:"TT Interfaces",sans-serif;font-weight:400;opacity:0;position:relative;flex-shrink:0;font-size:16px; }
+.layout-89 { font-family:"TT Interfaces",sans-serif;font-weight:400;opacity:.6;position:relative;flex-shrink:0;font-size:16px;white-space:pre; }
+.layout-90 { height:0;position:relative;flex-shrink:0;width:627px; }
+.layout-91 { position:absolute;inset:-1px 0; }
+.layout-92 { overflow-wrap:break-word;align-content:stretch;display:flex;gap:24px;align-items:flex-start;line-height:normal;font-style:normal;opacity:.6;position:relative;flex-shrink:0;width:100%;white-space:nowrap; }
+.layout-93 { font-family:Opium,serif;font-weight:400;position:relative;flex-shrink:0;color:#ae4928;font-size:24px; }
+.layout-94 { align-content:stretch;display:flex;align-items:center;justify-content:space-between;position:relative;flex-shrink:0;width:581px; }
+.layout-95 { font-family:"TT Interfaces",sans-serif;font-weight:400;opacity:.6;position:relative;flex-shrink:0;font-size:16px; }
+.layout-96 { overflow-wrap:break-word;align-content:stretch;display:flex;gap:24px;align-items:flex-start;line-height:normal;font-style:normal;opacity:.6;position:relative;flex-shrink:0;width:100%; }
+.layout-97 { height:558px;position:relative;border-radius:24px;flex-shrink:0;width:543px; }
+.layout-98 { position:absolute;display:contents;left:0;top:4017px; }
+.layout-99 { position:absolute;background-color:#11332a;height:746px;left:0;top:4017px;width:1445px; }
+.layout-100 { overflow-wrap:break-word;position:absolute;font-family:"TT Interfaces",sans-serif;font-weight:400;line-height:normal;left:calc(8.33% + 45px);font-style:normal;opacity:.6;font-size:16px;color:white;top:4380px;white-space:nowrap; }
+.layout-101 { overflow-wrap:break-word;position:absolute;font-family:"TT Interfaces",sans-serif;font-weight:400;line-height:normal;left:66.67%;font-style:normal;opacity:.6;font-size:16px;color:white;top:4380px;white-space:nowrap; }
+.layout-102 { translate:-50%;overflow-wrap:break-word;position:absolute;font-family:Opium,serif;font-weight:400;line-height:normal;left:calc(16.67% + 480px);font-style:normal;font-size:64px;text-align:center;color:white;top:4097px;width:818px; }
+.layout-103 { position:absolute;height:350px;left:calc(41.67% - 1px);border-radius:1000px;top:4215px;width:242px; }
+.layout-104 { position:absolute;background-color:#d9d9d9;inset:0;border-radius:1000px; }
+.layout-105 { position:absolute;inset:0;overflow:hidden;border-radius:1000px; }
+.layout-106 { position:absolute;height:100%;left:-116.81%;max-width:none;top:0;width:216.94%; }
+.layout-107 { translate:-50%;overflow-wrap:break-word;position:absolute;font-family:Opium,serif;font-weight:400;line-height:normal;left:calc(16.67% + 480px);font-style:normal;font-size:64px;text-align:center;color:white;top:4605px;width:818px; }
+.layout-108 { position:absolute;align-content:stretch;display:flex;flex-direction:column;gap:24px;align-items:center;left:0;padding:80px;top:4763px;width:1440px; }
+.layout-109 { overflow-wrap:break-word;align-content:stretch;display:flex;flex-direction:column;gap:8px;align-items:center;justify-content:center;font-style:normal;position:relative;flex-shrink:0;color:#163128;width:100%;white-space:nowrap; }
+.layout-110 { font-family:"TT Interfaces",sans-serif;font-weight:400;font-weight:400;line-height:0;position:relative;flex-shrink:0;font-size:48px; }
+.layout-111 { font-family:Opium,serif;font-weight:400;line-height:normal; }
+.layout-112 { font-family:Opium,serif;font-weight:400;line-height:normal;color:#ae4928; }
+.layout-113 { font-family:"TT Interfaces",sans-serif;font-weight:400;line-height:normal;opacity:.6;position:relative;flex-shrink:0;font-size:16px;text-align:center; }
+.layout-114 { align-content:stretch;display:flex;gap:24px;align-items:center;position:relative;flex-shrink:0;width:100%; }
+.layout-115 { align-content:stretch;display:flex;flex:1 0 0;flex-direction:column;gap:16px;align-items:flex-start;min-width:1px;position:relative; }
+.layout-116 { height:450px;position:relative;border-radius:18px;flex-shrink:0;width:100%; }
+.layout-117 { position:absolute;inset:0;overflow:hidden;pointer-events:none;border-radius:18px; }
+.layout-118 { position:absolute;height:100%;left:-3.21%;max-width:none;top:0;width:273.94%; }
+.layout-119 { overflow-wrap:break-word;align-content:stretch;display:flex;flex-direction:column;gap:16px;align-items:flex-start;line-height:normal;font-style:normal;position:relative;flex-shrink:0;color:#163128;width:100%; }
+.layout-120 { align-content:stretch;display:flex;flex-direction:column;gap:8px;align-items:flex-start;justify-content:center;position:relative;flex-shrink:0;width:100%; }
+.layout-121 { font-family:"TT Interfaces",sans-serif;font-weight:400;opacity:.6;position:relative;flex-shrink:0;font-size:12px;white-space:nowrap; }
+.layout-122 { font-family:Opium,serif;font-weight:400;min-width:100%;position:relative;flex-shrink:0;font-size:24px;width:min-content;white-space:pre-wrap; }
+.layout-123 { font-family:"TT Interfaces",sans-serif;font-weight:400;opacity:.6;position:relative;flex-shrink:0;font-size:14px;width:100%;white-space:pre-wrap; }
+.layout-124 { font-family:Opium,serif;font-weight:400;min-width:100%;position:relative;flex-shrink:0;font-size:24px;width:min-content; }
+.layout-125 { font-family:"TT Interfaces",sans-serif;font-weight:400;opacity:.6;position:relative;flex-shrink:0;font-size:14px;width:100%; }
+.layout-126 { background-color:#f8f4f0;align-content:stretch;display:flex;gap:109px;align-items:center;padding:80px;position:relative;width:100%;height:100%; }
+.layout-127 { overflow-wrap:break-word;align-content:stretch;display:flex;gap:24px;align-items:flex-start;line-height:normal;font-style:normal;position:relative;flex-shrink:0;width:100%;white-space:nowrap; }
+.layout-128 { height:1px;position:relative;flex-shrink:0;width:627px; }
+.layout-129 { position:absolute;inset:-25% 0 -100% 0; }
